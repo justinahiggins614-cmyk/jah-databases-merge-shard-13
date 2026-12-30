@@ -1,0 +1,8 @@
+{
+ "name": "Open Library Topology Works public Database",
+ "short_name": "openlibrary-subjects-topology",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

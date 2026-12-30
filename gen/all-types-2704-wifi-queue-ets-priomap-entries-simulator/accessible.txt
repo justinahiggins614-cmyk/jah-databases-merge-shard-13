@@ -1,0 +1,3 @@
+Wifi Queue ETS Priomap Entries Simulator generator
+https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2704-wifi-queue-ets-priomap-entries-simulator/
+Generated output labeled generated, not stored.

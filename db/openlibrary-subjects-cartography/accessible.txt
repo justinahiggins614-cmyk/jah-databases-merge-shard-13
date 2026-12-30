@@ -1,0 +1,31 @@
+Open Library Cartography Works — public database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-004.json (key openlibrary-subjects-cartography)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-cartography/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-cartography/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-cartography/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-cartography/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL8573630W Edition 1
+- /works/OL11504914W [Relief of Emile M. Blum.]
+- /works/OL1839996W The Map That Changed the World
+- /works/OL4907657W Maps and map-makers
+- /works/OL6813527W Voyage autour du monde … pendant les années 1817, 1818, 1819 et 1820
+- /works/OL4520539W Sémiologie graphique
+- /works/OL1924719W Assessing the accuracy of remotely sensed data
+- /works/OL7250425W Kartographie
+- /works/OL872223W Terra nostra
+- /works/OL21242255W Introduction to Geological Structures and Maps
+- /works/OL4227315W Landmarks of mapmaking
+- /works/OL6763570W Maps and their makers
+- /works/OL281426W Maps and Mapping (Young Discoverers)
+- /works/OL9883144W Graphs and Networks
+- /works/OL3485979W The bibliography of cartography
+- /works/OL16633249W Topographic laser ranging and scanning
+- /works/OL15394977W Taschenatlas der abgelegenen Inseln
+- /works/OL10337080W The Penguien Atlas of World History
+- /works/OL2770575W Map use
+- /works/OL6526419W The world map in Hereford Cathedral
+- /works/OL128271W British maps and map-makers
+- /works/OL16528832W Basic geological mapping
+- /works/OL180695W An introduction to mapwork and practical geography
+- /works/OL20098004W The Girl of Ink & Stars
+- /works/OL10733829W Federal personnel

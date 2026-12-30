@@ -1,0 +1,26 @@
+Wifi Queue CBS Lo Credit Simulator — public database
+generated design study, labeled generated; synthetic records only.
+20 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-000.json (key all-types-2702-wifi-queue-cbs-lo-credit-simulator)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2702-wifi-queue-cbs-lo-credit-simulator/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2702-wifi-queue-cbs-lo-credit-simulator/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2702-wifi-queue-cbs-lo-credit-simulator/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2702-wifi-queue-cbs-lo-credit-simulator/ai/
+Works by Anonymous of Peace. Free to use.
+- JAH-ALLTYPES-2702-PUB-01 Wi Fi Queue CBS Lo Credit Simulator - definition and scope
+- JAH-ALLTYPES-2702-PUB-02 Wi Fi Queue CBS Lo Credit Simulator - inputs and outputs
+- JAH-ALLTYPES-2702-PUB-03 Wi Fi Queue CBS Lo Credit Simulator - core algorithm
+- JAH-ALLTYPES-2702-PUB-04 Wi Fi Queue CBS Lo Credit Simulator - data structures
+- JAH-ALLTYPES-2702-PUB-05 Wi Fi Queue CBS Lo Credit Simulator - interfaces and protocols
+- JAH-ALLTYPES-2702-PUB-06 Wi Fi Queue CBS Lo Credit Simulator - deterministic test
+- JAH-ALLTYPES-2702-PUB-07 Wi Fi Queue CBS Lo Credit Simulator - works-or-not criterion
+- JAH-ALLTYPES-2702-PUB-08 Wi Fi Queue CBS Lo Credit Simulator - substitute simulator
+- JAH-ALLTYPES-2702-PUB-09 Wi Fi Queue CBS Lo Credit Simulator - benchmark against plain baseline
+- JAH-ALLTYPES-2702-PUB-10 Wi Fi Queue CBS Lo Credit Simulator - failure modes
+- JAH-ALLTYPES-2702-PUB-11 Wi Fi Queue CBS Lo Credit Simulator - safety and boundaries
+- JAH-ALLTYPES-2702-PUB-12 Wi Fi Queue CBS Lo Credit Simulator - accessibility plain version
+- JAH-ALLTYPES-2702-PUB-13 Wi Fi Queue CBS Lo Credit Simulator - privacy design
+- JAH-ALLTYPES-2702-PUB-14 Wi Fi Queue CBS Lo Credit Simulator - provenance and Signature ID
+- JAH-ALLTYPES-2702-PUB-15 Wi Fi Queue CBS Lo Credit Simulator - generator option space
+- JAH-ALLTYPES-2702-PUB-16 Wi Fi Queue CBS Lo Credit Simulator - website and AI behavior
+- JAH-ALLTYPES-2702-PUB-17 Wi Fi Queue CBS Lo Credit Simulator - calculator design
+- JAH-ALLTYPES-2702-PUB-18 Wi Fi Queue CBS Lo Credit Simulator - patent/spec draft points
+- JAH-ALLTYPES-2702-PUB-19 Wi Fi Queue CBS Lo Credit Simulator - gap evidence in manifest
+- JAH-ALLTYPES-2702-PUB-20 Wi Fi Queue CBS Lo Credit Simulator - hourly expansion next step

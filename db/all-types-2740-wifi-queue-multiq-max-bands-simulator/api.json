@@ -1,0 +1,14 @@
+{
+ "slug": "all-types-2740-wifi-queue-multiq-max-bands-simulator",
+ "name": "Wifi Queue MULTIQ Max Bands Simulator public Database",
+ "package": "all-types",
+ "edition": "public",
+ "record_count": 20,
+ "label": "generated design study, labeled generated; synthetic records only",
+ "data_shard": "data/shard-003.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2740-wifi-queue-multiq-max-bands-simulator/",
+ "v2_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2740-wifi-queue-multiq-max-bands-simulator/v2/",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2740-wifi-queue-multiq-max-bands-simulator/phone/",
+ "ai_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2740-wifi-queue-multiq-max-bands-simulator/ai/",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2740-wifi-queue-multiq-max-bands-simulator/"
+}

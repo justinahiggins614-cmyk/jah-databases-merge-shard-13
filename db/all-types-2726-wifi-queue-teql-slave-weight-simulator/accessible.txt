@@ -1,0 +1,26 @@
+Wifi Queue TEQL Slave Weight Simulator — public database
+generated design study, labeled generated; synthetic records only.
+20 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-002.json (key all-types-2726-wifi-queue-teql-slave-weight-simulator)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2726-wifi-queue-teql-slave-weight-simulator/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2726-wifi-queue-teql-slave-weight-simulator/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2726-wifi-queue-teql-slave-weight-simulator/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2726-wifi-queue-teql-slave-weight-simulator/ai/
+Works by Anonymous of Peace. Free to use.
+- JAH-ALLTYPES-2726-PUB-01 Wi Fi Queue TEQL Slave Weight Simulator - definition and scope
+- JAH-ALLTYPES-2726-PUB-02 Wi Fi Queue TEQL Slave Weight Simulator - inputs and outputs
+- JAH-ALLTYPES-2726-PUB-03 Wi Fi Queue TEQL Slave Weight Simulator - core algorithm
+- JAH-ALLTYPES-2726-PUB-04 Wi Fi Queue TEQL Slave Weight Simulator - data structures
+- JAH-ALLTYPES-2726-PUB-05 Wi Fi Queue TEQL Slave Weight Simulator - interfaces and protocols
+- JAH-ALLTYPES-2726-PUB-06 Wi Fi Queue TEQL Slave Weight Simulator - deterministic test
+- JAH-ALLTYPES-2726-PUB-07 Wi Fi Queue TEQL Slave Weight Simulator - works-or-not criterion
+- JAH-ALLTYPES-2726-PUB-08 Wi Fi Queue TEQL Slave Weight Simulator - substitute simulator
+- JAH-ALLTYPES-2726-PUB-09 Wi Fi Queue TEQL Slave Weight Simulator - benchmark against plain baseline
+- JAH-ALLTYPES-2726-PUB-10 Wi Fi Queue TEQL Slave Weight Simulator - failure modes
+- JAH-ALLTYPES-2726-PUB-11 Wi Fi Queue TEQL Slave Weight Simulator - safety and boundaries
+- JAH-ALLTYPES-2726-PUB-12 Wi Fi Queue TEQL Slave Weight Simulator - accessibility plain version
+- JAH-ALLTYPES-2726-PUB-13 Wi Fi Queue TEQL Slave Weight Simulator - privacy design
+- JAH-ALLTYPES-2726-PUB-14 Wi Fi Queue TEQL Slave Weight Simulator - provenance and Signature ID
+- JAH-ALLTYPES-2726-PUB-15 Wi Fi Queue TEQL Slave Weight Simulator - generator option space
+- JAH-ALLTYPES-2726-PUB-16 Wi Fi Queue TEQL Slave Weight Simulator - website and AI behavior
+- JAH-ALLTYPES-2726-PUB-17 Wi Fi Queue TEQL Slave Weight Simulator - calculator design
+- JAH-ALLTYPES-2726-PUB-18 Wi Fi Queue TEQL Slave Weight Simulator - patent/spec draft points
+- JAH-ALLTYPES-2726-PUB-19 Wi Fi Queue TEQL Slave Weight Simulator - gap evidence in manifest
+- JAH-ALLTYPES-2726-PUB-20 Wi Fi Queue TEQL Slave Weight Simulator - hourly expansion next step

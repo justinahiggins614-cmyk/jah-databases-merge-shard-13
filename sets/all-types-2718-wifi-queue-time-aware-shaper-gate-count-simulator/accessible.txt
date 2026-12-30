@@ -1,0 +1,6 @@
+Wifi Queue Time Aware Shaper Gate Count Simulator
+Package: all-types. generated design study, labeled generated; synthetic records only.
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2718-wifi-queue-time-aware-shaper-gate-count-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2718-wifi-queue-time-aware-shaper-gate-count-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2718-wifi-queue-time-aware-shaper-gate-count-simulator/
+Works by Anonymous of Peace. Free to use.

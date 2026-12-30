@@ -1,0 +1,14 @@
+{
+ "slug": "openlibrary-subjects-electronics",
+ "name": "Open Library Electronics Works public Database",
+ "package": "superset-harvest",
+ "edition": "public",
+ "record_count": 25,
+ "label": "stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only",
+ "data_shard": "data/shard-004.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-electronics/",
+ "v2_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-electronics/v2/",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-electronics/phone/",
+ "ai_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-electronics/ai/",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/openlibrary-subjects-electronics/"
+}

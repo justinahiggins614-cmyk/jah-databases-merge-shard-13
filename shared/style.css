@@ -1,0 +1,6 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#f4f6fb;color:#14213d}main{max-width:960px;margin:auto;padding:20px}
+a{color:#1756b8}.card{background:#fff;border:1px solid #d7deee;border-radius:14px;padding:16px;margin:12px 0}
+body.v2{background:linear-gradient(160deg,#071a3a,#0b2f66 55%,#112233);color:#eef3ff}body.v2 .card{background:rgba(255,255,255,.08);border-color:rgba(212,175,55,.5);backdrop-filter:blur(8px)}
+body.v2 a{color:#ffd76a}body.phone main{max-width:560px;padding:14px}input,button{font-size:1rem;padding:.6rem;border-radius:8px}
+pre{white-space:pre-wrap;word-break:break-word}.gold{color:#b8860b}body.v2 .gold{color:#ffd76a}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

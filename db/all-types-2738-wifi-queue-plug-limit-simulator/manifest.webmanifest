@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Queue Plug Limit Simulator public Database",
+ "short_name": "all-types-2738-wifi-queue-plug-limit-s",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

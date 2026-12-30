@@ -1,0 +1,8 @@
+{
+ "name": "Open Library Cartography Works Signature Database",
+ "short_name": "openlibrary-subjects-cartography-signa",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

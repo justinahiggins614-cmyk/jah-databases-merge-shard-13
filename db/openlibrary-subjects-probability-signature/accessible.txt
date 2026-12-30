@@ -1,0 +1,31 @@
+Open Library Probability Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-004.json (key openlibrary-subjects-probability-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-probability-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-probability-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-probability-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-probability-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL2630376W An Investigation of the Laws of Thought (Barnes & Noble)
+- /works/OL3295030W The Black Swan
+- /works/OL17047555W A first course in probability
+- /works/OL146759W An introduction to probability theory and its applications
+- /works/OL2181533W Time Series Analysis
+- /works/OL1808391W The fractal geometry of nature
+- /works/OL1862984W Introduction to Probability and Statistics
+- /works/OL47438W Fundamentals of probability
+- /works/OL5659011W Kurs teorii veroi︠a︡tnosteĭ
+- /works/OL65244W Introduction to probability models
+- /works/OL1153849W Statistical inference and analysis
+- /works/OL6840220W Introduction to probability and statistics
+- /works/OL8896441W Elementary Probability with Applications
+- /works/OL82141W Real analysis and probability
+- /works/OL1248561W Probability with statistical applications
+- /works/OL1248541W Fifty challenging problems in probability
+- /works/OL16599318W Probability foundations for engineers
+- /works/OL1886819W Introductory statistics
+- /works/OL1405798W A Course in Probability Theory
+- /works/OL8737539W The Endangered Self
+- /works/OL3290383W Probability and statistical inference
+- /works/OL7258967W The doctrine of chances
+- /works/OL18218948W Biological sequence analysis
+- /works/OL18001105W Toxicological risk assessment
+- /works/OL21251073W Statistical Power Analysis for the Social and Behavioral Sciences

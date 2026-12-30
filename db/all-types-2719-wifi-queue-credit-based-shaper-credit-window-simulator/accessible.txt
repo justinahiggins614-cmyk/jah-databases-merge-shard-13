@@ -1,0 +1,26 @@
+Wifi Queue Credit Based Shaper Credit Window Simulator — public database
+generated design study, labeled generated; synthetic records only.
+20 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-001.json (key all-types-2719-wifi-queue-credit-based-shaper-credit-window-simulator)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2719-wifi-queue-credit-based-shaper-credit-window-simulator/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2719-wifi-queue-credit-based-shaper-credit-window-simulator/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2719-wifi-queue-credit-based-shaper-credit-window-simulator/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2719-wifi-queue-credit-based-shaper-credit-window-simulator/ai/
+Works by Anonymous of Peace. Free to use.
+- JAH-ALLTYPES-2719-PUB-01 Wi Fi Queue Credit Based Shaper Credit Window Simulator - definition and scope
+- JAH-ALLTYPES-2719-PUB-02 Wi Fi Queue Credit Based Shaper Credit Window Simulator - inputs and outputs
+- JAH-ALLTYPES-2719-PUB-03 Wi Fi Queue Credit Based Shaper Credit Window Simulator - core algorithm
+- JAH-ALLTYPES-2719-PUB-04 Wi Fi Queue Credit Based Shaper Credit Window Simulator - data structures
+- JAH-ALLTYPES-2719-PUB-05 Wi Fi Queue Credit Based Shaper Credit Window Simulator - interfaces and protocols
+- JAH-ALLTYPES-2719-PUB-06 Wi Fi Queue Credit Based Shaper Credit Window Simulator - deterministic test
+- JAH-ALLTYPES-2719-PUB-07 Wi Fi Queue Credit Based Shaper Credit Window Simulator - works-or-not criterion
+- JAH-ALLTYPES-2719-PUB-08 Wi Fi Queue Credit Based Shaper Credit Window Simulator - substitute simulator
+- JAH-ALLTYPES-2719-PUB-09 Wi Fi Queue Credit Based Shaper Credit Window Simulator - benchmark against plain baseline
+- JAH-ALLTYPES-2719-PUB-10 Wi Fi Queue Credit Based Shaper Credit Window Simulator - failure modes
+- JAH-ALLTYPES-2719-PUB-11 Wi Fi Queue Credit Based Shaper Credit Window Simulator - safety and boundaries
+- JAH-ALLTYPES-2719-PUB-12 Wi Fi Queue Credit Based Shaper Credit Window Simulator - accessibility plain version
+- JAH-ALLTYPES-2719-PUB-13 Wi Fi Queue Credit Based Shaper Credit Window Simulator - privacy design
+- JAH-ALLTYPES-2719-PUB-14 Wi Fi Queue Credit Based Shaper Credit Window Simulator - provenance and Signature ID
+- JAH-ALLTYPES-2719-PUB-15 Wi Fi Queue Credit Based Shaper Credit Window Simulator - generator option space
+- JAH-ALLTYPES-2719-PUB-16 Wi Fi Queue Credit Based Shaper Credit Window Simulator - website and AI behavior
+- JAH-ALLTYPES-2719-PUB-17 Wi Fi Queue Credit Based Shaper Credit Window Simulator - calculator design
+- JAH-ALLTYPES-2719-PUB-18 Wi Fi Queue Credit Based Shaper Credit Window Simulator - patent/spec draft points
+- JAH-ALLTYPES-2719-PUB-19 Wi Fi Queue Credit Based Shaper Credit Window Simulator - gap evidence in manifest
+- JAH-ALLTYPES-2719-PUB-20 Wi Fi Queue Credit Based Shaper Credit Window Simulator - hourly expansion next step

@@ -1,0 +1,3 @@
+Wifi Queue QFQ Max Classes Simulator generator
+https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2735-wifi-queue-qfq-max-classes-simulator/
+Generated output labeled generated, not stored.

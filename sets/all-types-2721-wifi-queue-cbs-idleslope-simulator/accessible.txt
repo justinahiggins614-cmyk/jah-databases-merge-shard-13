@@ -1,0 +1,6 @@
+Wifi Queue CBS Idleslope Simulator
+Package: all-types. generated design study, labeled generated; synthetic records only.
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2721-wifi-queue-cbs-idleslope-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2721-wifi-queue-cbs-idleslope-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2721-wifi-queue-cbs-idleslope-simulator/
+Works by Anonymous of Peace. Free to use.

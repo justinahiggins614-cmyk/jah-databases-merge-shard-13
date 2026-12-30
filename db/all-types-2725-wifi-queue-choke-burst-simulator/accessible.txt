@@ -1,0 +1,26 @@
+Wifi Queue Choke Burst Simulator — public database
+generated design study, labeled generated; synthetic records only.
+20 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-002.json (key all-types-2725-wifi-queue-choke-burst-simulator)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2725-wifi-queue-choke-burst-simulator/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2725-wifi-queue-choke-burst-simulator/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2725-wifi-queue-choke-burst-simulator/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2725-wifi-queue-choke-burst-simulator/ai/
+Works by Anonymous of Peace. Free to use.
+- JAH-ALLTYPES-2725-PUB-01 Wi Fi Queue Choke Burst Simulator - definition and scope
+- JAH-ALLTYPES-2725-PUB-02 Wi Fi Queue Choke Burst Simulator - inputs and outputs
+- JAH-ALLTYPES-2725-PUB-03 Wi Fi Queue Choke Burst Simulator - core algorithm
+- JAH-ALLTYPES-2725-PUB-04 Wi Fi Queue Choke Burst Simulator - data structures
+- JAH-ALLTYPES-2725-PUB-05 Wi Fi Queue Choke Burst Simulator - interfaces and protocols
+- JAH-ALLTYPES-2725-PUB-06 Wi Fi Queue Choke Burst Simulator - deterministic test
+- JAH-ALLTYPES-2725-PUB-07 Wi Fi Queue Choke Burst Simulator - works-or-not criterion
+- JAH-ALLTYPES-2725-PUB-08 Wi Fi Queue Choke Burst Simulator - substitute simulator
+- JAH-ALLTYPES-2725-PUB-09 Wi Fi Queue Choke Burst Simulator - benchmark against plain baseline
+- JAH-ALLTYPES-2725-PUB-10 Wi Fi Queue Choke Burst Simulator - failure modes
+- JAH-ALLTYPES-2725-PUB-11 Wi Fi Queue Choke Burst Simulator - safety and boundaries
+- JAH-ALLTYPES-2725-PUB-12 Wi Fi Queue Choke Burst Simulator - accessibility plain version
+- JAH-ALLTYPES-2725-PUB-13 Wi Fi Queue Choke Burst Simulator - privacy design
+- JAH-ALLTYPES-2725-PUB-14 Wi Fi Queue Choke Burst Simulator - provenance and Signature ID
+- JAH-ALLTYPES-2725-PUB-15 Wi Fi Queue Choke Burst Simulator - generator option space
+- JAH-ALLTYPES-2725-PUB-16 Wi Fi Queue Choke Burst Simulator - website and AI behavior
+- JAH-ALLTYPES-2725-PUB-17 Wi Fi Queue Choke Burst Simulator - calculator design
+- JAH-ALLTYPES-2725-PUB-18 Wi Fi Queue Choke Burst Simulator - patent/spec draft points
+- JAH-ALLTYPES-2725-PUB-19 Wi Fi Queue Choke Burst Simulator - gap evidence in manifest
+- JAH-ALLTYPES-2725-PUB-20 Wi Fi Queue Choke Burst Simulator - hourly expansion next step

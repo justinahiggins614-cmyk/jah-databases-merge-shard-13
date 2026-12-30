@@ -1,0 +1,6 @@
+Wifi Queue QFQ Max Classes Simulator
+Package: all-types. generated design study, labeled generated; synthetic records only.
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2735-wifi-queue-qfq-max-classes-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2735-wifi-queue-qfq-max-classes-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2735-wifi-queue-qfq-max-classes-simulator/
+Works by Anonymous of Peace. Free to use.

@@ -1,0 +1,6 @@
+Wifi Queue TAPRIO Flags Simulator
+Package: all-types. generated design study, labeled generated; synthetic records only.
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2701-wifi-queue-taprio-flags-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2701-wifi-queue-taprio-flags-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2701-wifi-queue-taprio-flags-simulator/
+Works by Anonymous of Peace. Free to use.

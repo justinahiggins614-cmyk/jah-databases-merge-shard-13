@@ -1,0 +1,14 @@
+{
+ "name": "JAH Databases Merge Shard 13 API",
+ "sets": 50,
+ "databases": 100,
+ "stored_records": 2028,
+ "by_package": {
+  "all-types": 40,
+  "mind-blowing": 2,
+  "best-ai-max-out": 2,
+  "superset-harvest": 6
+ },
+ "registry": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/registry.json",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

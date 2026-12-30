@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Queue TAPRIO Flags Simulator public Database",
+ "short_name": "all-types-2701-wifi-queue-taprio-flags",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

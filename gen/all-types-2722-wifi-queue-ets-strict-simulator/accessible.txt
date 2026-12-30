@@ -1,0 +1,3 @@
+Wifi Queue ETS Strict Simulator generator
+https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2722-wifi-queue-ets-strict-simulator/
+Generated output labeled generated, not stored.

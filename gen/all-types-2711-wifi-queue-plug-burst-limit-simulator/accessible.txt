@@ -1,0 +1,3 @@
+Wifi Queue Plug Burst Limit Simulator generator
+https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2711-wifi-queue-plug-burst-limit-simulator/
+Generated output labeled generated, not stored.

@@ -1,0 +1,31 @@
+Open Library Number Theory Works — public database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-004.json (key openlibrary-subjects-number-theory)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-number-theory/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-number-theory/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-number-theory/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-number-theory/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL8012480W Trackers
+- /works/OL1213676W Problems and theorems in analysis
+- /works/OL31155W Fermat's Last Theorem
+- /works/OL27859W From zero to infinity
+- /works/OL1326274W The Higher Arithmetic
+- /works/OL1133702W Principia mathematica
+- /works/OL2393838W Disquistiones arithmeticae
+- /works/OL14856225W The general theory of Dirichlet's series
+- /works/OL181269W Lehrbuch der Algebra
+- /works/OL41168W Zero
+- /works/OL21540582W Elementary Number Theory and Its Applications
+- /works/OL14856220W An introduction to the theory of numbers
+- /works/OL14856207W Grundlagen der Analysis
+- /works/OL5747128W The music of the primes
+- /works/OL1399335W Cohomologie galoisienne
+- /works/OL19898562W Ramanujan's Notebooks
+- /works/OL7166302W The fascination of numbers
+- /works/OL4450288W An introduction to the theory of numbers
+- /works/OL1077972W Figuring
+- /works/OL19898561W Ramanujan's Lost Notebook
+- /works/OL4618812W The Number System
+- /works/OL113197W Numbers
+- /works/OL1399332W Corps locaux
+- /works/OL2409718W Essays on the theory of numbers
+- /works/OL9005088W History of the theory of numbers

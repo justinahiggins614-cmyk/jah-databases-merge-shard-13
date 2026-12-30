@@ -1,0 +1,31 @@
+Open Library Electronics Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-004.json (key openlibrary-subjects-electronics-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-electronics-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-electronics-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-electronics-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/openlibrary-subjects-electronics-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL16959776W Advances in imaging and electron physics
+- /works/OL17267509W Old School
+- /works/OL5049432W The ARRL handbook for the radio amateur
+- /works/OL19809222W Handbook of nanophysics
+- /works/OL25645647W Advances in Electronics and Electron Physics
+- /works/OL28178561W IEE proceedings
+- /works/OL1814389W Digital Electronics
+- /works/OL20751516W Applications in Electronics Pervading Industry, Environment and Society
+- /works/OL473596W Electronics Fundamentals
+- /works/OL7938237W Advances in Electronics and Electron Physics (Advances in Imaging and Electron Physics)
+- /works/OL21252567W Electrical Installation Calculations
+- /works/OL4282773W Detection, estimation, and modulation theory
+- /works/OL21694987W PIC16F1847 Microcontroller-Based Programmable Logic Controller
+- /works/OL16915299W Basic electrical installation work
+- /works/OL145379W Advances in Electronics and Electron Physics
+- /works/OL19824480W Advances in imaging and electron physics
+- /works/OL2513835W Electric circuits
+- /works/OL2751211W Electronic principles
+- /works/OL16664181W Handbook of zinc oxide and related materials
+- /works/OL1907533W Electronics
+- /works/OL20988891W Today's Technician
+- /works/OL28968159W Basic Engineering Circuit Analysis
+- /works/OL3505210W Control Systems Engineering
+- /works/OL1802156W Machine design
+- /works/OL6610651W Drake's radio cyclopedia

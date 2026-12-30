@@ -1,0 +1,3 @@
+Wifi Queue Frame Preemption Release Advance Simulator generator
+https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2729-wifi-queue-frame-preemption-release-advance-simulator/
+Generated output labeled generated, not stored.

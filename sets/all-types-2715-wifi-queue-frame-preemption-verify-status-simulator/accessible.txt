@@ -1,0 +1,6 @@
+Wifi Queue Frame Preemption Verify Status Simulator
+Package: all-types. generated design study, labeled generated; synthetic records only.
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2715-wifi-queue-frame-preemption-verify-status-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/all-types-2715-wifi-queue-frame-preemption-verify-status-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/gen/all-types-2715-wifi-queue-frame-preemption-verify-status-simulator/
+Works by Anonymous of Peace. Free to use.

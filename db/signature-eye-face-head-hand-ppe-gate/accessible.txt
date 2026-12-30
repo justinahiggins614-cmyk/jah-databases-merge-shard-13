@@ -1,0 +1,18 @@
+Signature Eye Face Head Hand PPE Gate — public database
+best-AI safety/capability gate design study, labeled generated; educational only, not medical/legal advice; simulator, no parity claim.
+12 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/data/shard-004.json (key signature-eye-face-head-hand-ppe-gate)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/signature-eye-face-head-hand-ppe-gate/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/signature-eye-face-head-hand-ppe-gate/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/signature-eye-face-head-hand-ppe-gate/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/db/signature-eye-face-head-hand-ppe-gate/ai/
+Works by Anonymous of Peace. Free to use.
+- PUB-01 Hazard assessment first, certified in writing
+- PUB-02 Eye and face protection duties
+- PUB-03 Face shield and welding helmet are second layers
+- PUB-04 Eye injury scale and the wrong-protector seam
+- PUB-05 Head protection types and classes
+- PUB-06 Hand protection selection method
+- PUB-07 Chemical gloves run on breakthrough time
+- PUB-08 The glove can be the hazard: entanglement
+- PUB-09 Hand injury scale and the no-glove / wrong-glove split
+- PUB-10 PPE-detection AI: presence is easier than absence, small items weakest
+- PUB-11 Absence detection and false alarms
+- PUB-12 Fit, condition, training, payment
